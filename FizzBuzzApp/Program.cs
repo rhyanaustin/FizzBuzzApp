@@ -1,18 +1,20 @@
-﻿using System.Security.Cryptography.X509Certificates;
-using FizzBuzzApp;
+﻿using System;
+using System.Collections.Generic;
 
 namespace FizzBuzzApp
 {
-    internal class Program
+    public class Program
     {
         static void Main(string[] args)
         {
-            var values = FizzBuzz.GetValues();
+            var values = FizzBuzz.GetFizzBuzzSequence();
 
             foreach (var value in values)
             {
                 Console.WriteLine(value);
             }
+
+            Console.ReadLine();
         }
     }
 }
